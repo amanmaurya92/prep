@@ -1,0 +1,31 @@
+{
+  "id": "striver-a2z",
+  "name": "Striver A2Z",
+  "description": "Structured DSA progression from basics to advanced topics. Add step-by-step problems in JSON as needed.",
+  "topicOrder": [
+    "Arrays & Hashing",
+    "Binary Search",
+    "Linked List",
+    "Stack",
+    "Trees",
+    "Graphs",
+    "Dynamic Programming"
+  ],
+  "questionIds": [
+    "two-sum",
+    "maximum-subarray",
+    "merge-intervals",
+    "find-minimum-in-rotated-sorted-array",
+    "search-in-rotated-sorted-array",
+    "reverse-linked-list",
+    "linked-list-cycle",
+    "valid-parentheses",
+    "binary-tree-level-order-traversal",
+    "validate-binary-search-tree",
+    "number-of-islands",
+    "course-schedule",
+    "house-robber",
+    "coin-change",
+    "longest-common-subsequence"
+  ]
+}

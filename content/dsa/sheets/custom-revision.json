@@ -1,0 +1,19 @@
+{
+  "id": "custom-revision",
+  "name": "Custom Revision Sheet",
+  "description": "Personal high-yield revision list. Edit content/dsa/sheets/custom-revision.json to curate questions.",
+  "topicOrder": [
+    "Arrays & Hashing",
+    "Sliding Window",
+    "Trees",
+    "Graphs",
+    "Dynamic Programming"
+  ],
+  "questionIds": [
+    "minimum-window-substring",
+    "binary-tree-maximum-path-sum",
+    "course-schedule",
+    "longest-increasing-subsequence",
+    "longest-common-subsequence"
+  ]
+}

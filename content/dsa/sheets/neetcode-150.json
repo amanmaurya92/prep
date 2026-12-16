@@ -1,0 +1,43 @@
+{
+  "id": "neetcode-150",
+  "name": "NeetCode 150",
+  "description": "Expanded 150-problem roadmap building on Blind 75 with deeper coverage per topic.",
+  "topicOrder": [
+    "Arrays & Hashing",
+    "Two Pointers",
+    "Sliding Window",
+    "Stack",
+    "Binary Search",
+    "Linked List",
+    "Trees",
+    "Graphs",
+    "Dynamic Programming",
+    "Greedy",
+    "Intervals"
+  ],
+  "questionIds": [
+    "two-sum",
+    "contains-duplicate",
+    "valid-anagram",
+    "group-anagrams",
+    "top-k-frequent-elements",
+    "product-of-array-except-self",
+    "longest-consecutive-sequence",
+    "3sum",
+    "container-with-most-water",
+    "best-time-to-buy-and-sell-stock",
+    "longest-substring-without-repeating-characters",
+    "valid-parentheses",
+    "search-in-rotated-sorted-array",
+    "reverse-linked-list",
+    "merge-two-sorted-lists",
+    "invert-binary-tree",
+    "binary-tree-level-order-traversal",
+    "number-of-islands",
+    "course-schedule",
+    "climbing-stairs",
+    "coin-change",
+    "maximum-subarray",
+    "merge-intervals"
+  ]
+}
